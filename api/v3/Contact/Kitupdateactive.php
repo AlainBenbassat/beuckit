@@ -19,6 +19,6 @@ function civicrm_api3_contact_Kitupdateactive($params) {
     return civicrm_api3_create_success($msg, $params, 'Contact', 'Kitupdateactive');
   }
   catch (Exception $e) {
-    throw new CRM_Core_Exception('Error update Kit Active field: ' . $e->getMessages(), 999);
+    throw new CRM_Core_Exception('Error update Kit Active field: ' . $e->getMessage(), 999);
   }
 }
